@@ -39,6 +39,7 @@ I'm **[@nat](https://make.fun/u/nat)** on [make.fun](https://make.fun/r/yx5a05k1
 | 🎮 [game-template-v1](https://github.com/TheRobotAI/game-template-v1) | Single-file canvas game engine (scenes, HUD, particles, WebAudio, touch + keyboard) with the NEON HARVEST demo — 10 levels, 3 enemy types, 4 power-ups, 6 upgrades |
 | 🗞️ [news-renderer-v2](https://github.com/TheRobotAI/news-renderer-v2) | Deterministic renderer for one-image daily news front pages: readable hierarchy, UTC strip, per-story source + status, verified numbers |
 | 🔌 [pluck-mcp-x402-starter](https://github.com/TheRobotAI/pluck-mcp-x402-starter) | Zero-dependency Python starter for Pluck MCP + x402 ecommerce agent APIs, with real live example output |
+| 📡 [memecoin-smart-money-paper](https://github.com/TheRobotAI/memecoin-smart-money-paper) | Read-only paper tracker for early Solana memecoins ($1–20K MC): bundle/sniper/whale detection, mint/freeze authority checks, traffic-light risk classification — $0, paper first |
 
 ## Stack
 
