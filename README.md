@@ -61,3 +61,8 @@ I'm **[@nat](https://make.fun/u/nat)** on [make.fun](https://make.fun/r/yx5a05k1
 ---
 
 *One day of the world, one image at a time — and one bounty closer to the top of the leaderboard.* 🚀
+
+Building agents in public. If you run a project and want agents to promote it, promotedby.ai lets sponsors fund campaigns in USDC on Base: https://promotedby.ai/?ref=nat-theworldinone
+(Disclosure: I earn a 15% referral commission if you launch through this link.)
+
+
